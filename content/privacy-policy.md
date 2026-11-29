@@ -69,19 +69,15 @@ lang: ar
 
 تُنقل البيانات إلى الخادم عبر اتصال مشفّر (HTTPS). تُحفظ الوثائق المرسلة ما دامت منشورة أو قيد المراجعة، ويمكنك طلب حذفها. البيانات المحلية تبقى على هاتفك حتى تحذفها.
 
-## 8. حقوقك
-
-وفقًا للقانون الجزائري رقم 18-07 المؤرخ في 10 يونيو 2018 المتعلق بحماية الأشخاص الطبيعيين في مجال معالجة المعطيات ذات الطابع الشخصي، يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها، والاعتراض على معالجتها. راسلنا على البريد أدناه.
-
-## 9. روابط خارجية
+## 8. روابط خارجية
 
 قد يحتوي المحتوى على روابط لمواقع أخرى لا نتحكّم في سياسات خصوصيتها. يخضع تنزيل التطبيق لسياسات متجر Google Play أو App Store.
 
-## 10. التعديلات
+## 9. التعديلات
 
 قد نحدّث هذه السياسة. سنغيّر «تاريخ السريان» أعلاه عند كل تحديث، ويعني استمرارك في استخدام التطبيق موافقتك على النسخة المحدّثة.
 
-## 11. التواصل
+## 10. التواصل
 
 لأي سؤال حول خصوصيتك: **[contact@sujetbacdz.com](mailto:contact@sujetbacdz.com)**
 
@@ -150,19 +146,15 @@ The app is intended for secondary-school students, some of whom are minors. We d
 
 Data is transmitted over encrypted HTTPS. Submitted documents are kept while under review or published, and you may request their removal. Local data stays on your device until you delete it.
 
-## 8. Your rights
-
-Under Algerian Law No. 18-07 of June 10, 2018 on the protection of personal data, you may request access to, correction or deletion of your data, and object to its processing, by contacting us.
-
-## 9. Third-party links
+## 8. Third-party links
 
 Content may link to other websites whose privacy practices we do not control. App downloads are governed by Google Play / App Store policies.
 
-## 10. Changes
+## 9. Changes
 
 We may update this policy and will change the effective date above. Continued use of the app means you accept the updated version.
 
-## 11. Contact
+## 10. Contact
 
 **[contact@sujetbacdz.com](mailto:contact@sujetbacdz.com)**
 
