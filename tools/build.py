@@ -21,8 +21,8 @@ CONTACT = 'contact@sujetbacdz.com'
 PAGES = {
     'privacy-policy': {
         'icon': 'shield',
-        'ar': {'title': 'سياسة الخصوصية', 'lead': 'كيف يتعامل تطبيق SujetBacDz مع معلوماتك، وما الذي يبقى على هاتفك، وما هي حقوقك.'},
-        'en': {'title': 'Privacy Policy', 'lead': 'How the SujetBacDz app handles your information, what stays on your device, and your rights.'},
+        'ar': {'title': 'سياسة الخصوصية', 'lead': 'كيف يتعامل تطبيق SujetBacDz مع معلوماتك، وما الذي يبقى على هاتفك فقط.'},
+        'en': {'title': 'Privacy Policy', 'lead': 'How the SujetBacDz app handles your information and what stays only on your device.'},
     },
     'terms': {
         'icon': 'file',
